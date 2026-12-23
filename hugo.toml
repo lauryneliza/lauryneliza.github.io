@@ -1,6 +1,6 @@
 baseURL = "https://www.laurynewilliams.com/"
 theme = "hugo-apero"
-languageCode = "en-us"
+languageCode = "en-US"
 title = "Lauryn E. Williams"
 author = "Lauryn E. Williams"
 copyright = "" # set to override the auto generated copyright using org info and now year
