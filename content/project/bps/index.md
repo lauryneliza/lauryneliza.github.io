@@ -28,7 +28,7 @@ Understanding TŻO formation rates can provide important information on the curr
 ## BPASS / TUI
 Using criteria taken from our [hydrodynamical simulations](/project/hydro), we utilized BPASS and its auxiliary gravitational wave (GW) code, TUI, to calculate the formation rate of TŻOs within the Milky Way and Magellanic Clouds. Those rates were compared across 4 different natal kick velocity distributions and 2 different remnant prescriptions. 
 
-**This work is in prep and is expected to be submitted soon.**
+**This work is in review for ApJ.**
 
 
 <!-- 
